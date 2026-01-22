@@ -1,149 +1,260 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    
+    <!-- tumhara existing code as-it-is -->
+
+    <!-- SEO START (sirf ye add hoga) -->
+    <title>Dhanke Farm | Fresh Garlic & Farm Products</title>
+    <meta name="description" content="Dhanke Farm provides fresh garlic, farm products and natural agriculture solutions directly from farmers.">
+    <meta name="keywords" content="Dhanke Farm, garlic farm, fresh garlic India, organic farming">
+    <meta name="author" content="Dhanke Farm">
+    <!-- SEO END -->
+
+    <!-- tumhara baaki code same rahega -->
+
     <meta charset="UTF-8">
-
-    <!-- ✅ SEO + MOBILE -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- ✅ SEO TITLE -->
-    <title>Dhanke Farm | Fresh Garlic & Wheat Supplier from Maharashtra</title>
-
-    <!-- ✅ META DESCRIPTION -->
-    <meta name="description" content="Dhanke Farm is a trusted farm in Maharashtra supplying fresh garlic, wheat and organic farm products directly from farmers. Call or WhatsApp for bulk orders.">
-
-    <!-- ✅ KEYWORDS -->
-    <meta name="keywords" content="Dhanke Farm, garlic supplier Maharashtra, fresh garlic India, wheat supplier, organic farm products">
-
-    <!-- ✅ CANONICAL -->
-    <link rel="canonical" href="https://pushpendra54.github.io/dhankefarm/">
-
-    <!-- ✅ SOCIAL PREVIEW -->
-    <meta property="og:title" content="Dhanke Farm | Fresh Garlic & Wheat Supplier">
-    <meta property="og:description" content="Fresh garlic and wheat directly from Dhanke Farm, Maharashtra.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://pushpendra54.github.io/dhankefarm/">
-    <meta property="og:image" content="https://via.placeholder.com/600x400?text=Dhanke+Farm">
-
+    <title>DHANKE'S FARM - Professional Business Website</title>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
-
     <style>
         /* Reset and Base Styles */
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Roboto', sans-serif; line-height: 1.6; color: #333; background-color: #f9f9f9; }
-        a { text-decoration: none; color: #4CAF50; }
+        a { text-decoration: none; color: #4CAF50; transition: color 0.3s; }
+        a:hover { color: #388E3C; }
         img { max-width: 100%; height: auto; border-radius: 8px; }
+        video { max-width: 100%; height: auto; border-radius: 8px; }
 
-        header { background: #fff; box-shadow: 0 4px 8px rgba(0,0,0,0.1); position: sticky; top: 0; }
-        nav { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; max-width: 1200px; margin: auto; }
+        /* Header */
+        header { background: #fff; box-shadow: 0 4px 8px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 100; }
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; max-width: 1200px; margin: 0 auto; }
         .logo { font-size: 1.8rem; font-weight: 700; color: #4CAF50; }
         nav ul { list-style: none; display: flex; }
         nav ul li { margin-left: 2rem; }
+        nav ul li a { color: #333; font-weight: 400; transition: color 0.3s; }
+        nav ul li a:hover { color: #4CAF50; }
 
-        .hero {
-            background: linear-gradient(135deg, #4CAF50, #388E3C);
-            color: white;
-            text-align: center;
-            padding: 5rem 2rem;
-        }
+        /* Hero Section */
+        .hero { background: linear-gradient(135deg, #4CAF50, #388E3C); color: white; text-align: center; padding: 5rem 2rem; position: relative; overflow: hidden; }
+        .hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: url('https://via.placeholder.com/1200x600/4CAF50/fff?text=Farm+Landscape') no-repeat center/cover; opacity: 0.2; z-index: -1; }
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; font-weight: 700; }
+        .hero p { font-size: 1.3rem; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto; }
+        .hero img { max-width: 400px; margin-top: 2rem; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
+        .hero-buttons { margin-top: 2rem; }
+        .hero-buttons a { display: inline-block; padding: 12px 24px; margin: 0 10px; border-radius: 8px; font-size: 1.1rem; font-weight: 500; transition: all 0.3s; }
+        .call-button { background-color: #007bff; color: white; }
+        .call-button:hover { background-color: #0056b3; }
+        .whatsapp-button { background-color: #25d366; color: white; }
+        .whatsapp-button:hover { background-color: #128c7e; }
 
-        .hero h1 { font-size: 2.8rem; margin-bottom: 1rem; }
-        .hero p { font-size: 1.2rem; max-width: 650px; margin: auto; }
+        /* Sections */
+        section { padding: 4rem 2rem; max-width: 1200px; margin: 0 auto; }
+        .about, .services, .video, .contact { background: #fff; margin-bottom: 2rem; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.1); padding: 2rem; }
+        .about h2, .services h2, .video h2, .contact h2 { text-align: center; margin-bottom: 2rem; color: #4CAF50; font-weight: 700; font-size: 2rem; }
+        .about { display: flex; align-items: center; gap: 2rem; }
+        .about img { flex: 1; max-width: 300px; }
+        .about .text { flex: 2; }
+        .services .service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+        .service { text-align: center; padding: 1.5rem; background: #f9f9f9; border-radius: 8px; transition: transform 0.3s; }
+        .service:hover { transform: translateY(-5px); }
+        .service img { width: 100px; height: 100px; border-radius: 50%; margin-bottom: 1rem; object-fit: cover; }
+        .video { text-align: center; }
+        .contact form { display: grid; gap: 1rem; max-width: 500px; margin: 0 auto; }
+        .contact input, .contact textarea, .contact button { padding: 0.75rem; border: 1px solid #ddd; border-radius: 8px; font-family: inherit; }
+        .contact button { background: #4CAF50; color: white; cursor: pointer; transition: background 0.3s; font-weight: 500; }
+        .contact button:hover { background: #388E3C; }
 
-        .hero-buttons a {
-            display: inline-block;
-            padding: 12px 24px;
-            margin: 15px;
-            border-radius: 8px;
-            color: white;
-            font-weight: 500;
-        }
+        /* Footer */
+        footer { background: #333; color: white; text-align: center; padding: 1.5rem; }
+        footer p { margin-bottom: 0.5rem; }
+        .admin-toggle { cursor: pointer; color: #4CAF50; transition: color 0.3s; }
+        .admin-toggle:hover { color: #66BB6A; }
 
-        .call-button { background: #007bff; }
-        .whatsapp-button { background: #25d366; }
+        /* Admin Panel */
+        .admin-panel { display: none; background: #f9f9f9; padding: 2rem; border-top: 1px solid #ccc; position: fixed; bottom: 0; width: 100%; z-index: 200; overflow-y: auto; max-height: 50vh; box-shadow: 0 -4px 8px rgba(0,0,0,0.1); }
+        .admin-panel input { margin: 0.5rem; padding: 0.5rem; border: 1px solid #ddd; border-radius: 4px; }
+        .admin-panel button { padding: 0.5rem 1rem; background: #4CAF50; color: white; border: none; cursor: pointer; border-radius: 4px; transition: background 0.3s; }
+        .admin-panel button:hover { background: #388E3C; }
+        .editable { border: 1px dashed transparent; padding: 0.5rem; transition: border 0.3s; }
+        .admin-mode .editable { border-color: #4CAF50; }
 
-        section {
-            padding: 4rem 2rem;
-            max-width: 1200px;
-            margin: auto;
-            background: white;
-            margin-top: 2rem;
-            border-radius: 12px;
-        }
-
-        h2 { text-align: center; color: #4CAF50; margin-bottom: 2rem; }
-
-        footer {
-            background: #333;
-            color: white;
-            text-align: center;
-            padding: 1.5rem;
-            margin-top: 2rem;
-        }
-
-        @media (max-width: 768px) {
-            nav ul { flex-direction: column; }
-            .hero h1 { font-size: 2.2rem; }
+        /* Responsive */
+        @media (max-width: 768px) { 
+            nav ul { flex-direction: column; margin-top: 1rem; }
+            .hero h1 { font-size: 2.5rem; }
+            .about { flex-direction: column; text-align: center; }
+            .service-grid { grid-template-columns: 1fr; }
+            .hero-buttons a { display: block; margin: 10px auto; width: 200px; }
         }
     </style>
 </head>
-
 <body>
+    <header>
+        <nav>
+            <div class="logo editable" id="company-name">DHANKE'S FARM</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#video">Video</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<header>
-    <nav>
-        <div class="logo">DHANKE'S FARM</div>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#services">Products</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-</header>
+    <section id="home" class="hero">
+        <h1 class="editable" id="hero-title">Welcome to DHANKE'S FARM</h1>
+        <p class="editable" id="hero-text">Fresh, organic produce straight from our farm to your table. Sustainable farming for a healthier tomorrow.</p>
+        <div class="hero-buttons">
+            <a href="tel:+917798815415" class="call-button">📞 Call Now</a>
+            <a href="https://wa.me/917798815415" target="_blank" class="whatsapp-button">💬 WhatsApp</a>
+        </div>
+        <img id="hero-image" src="https://via.placeholder.com/400x300/4CAF50/fff?text=Farm+Hero+Image" alt="Hero Image">
+    </section>
 
-<section id="home" class="hero">
-    <!-- ✅ SEO H1 (ONLY ONE H1) -->
-    <h1>Fresh Garlic & Wheat Supplier from Maharashtra – Dhanke Farm</h1>
+    <section id="about" class="about">
+        <img id="about-image" src="https://via.placeholder.com/300x300/388E3C/fff?text=About+Farm" alt="About Image">
+        <div class="text">
+            <h2 class="editable" id="about-title">About Us</h2>
+            <p class="editable" id="about-text">DHANKE'S FARM is a family-owned farm dedicated to providing high-quality, organic fruits and vegetables. Established in 2020, we use eco-friendly practices to ensure the best for our community and the environment.</p>
+        </div>
+    </section>
 
-    <p>We supply farm-fresh garlic, wheat and organic produce directly from farmers to wholesalers and businesses.</p>
+    <section id="services" class="services">
+        <h2 class="editable" id="services-title">Our Services</h2>
+        <div class="service-grid">
+            <div class="service">
+                <img id="service1-image" src="https://via.placeholder.com/100x100/4CAF50/fff?text=Organic+Produce" alt="Organic Produce">
+                <h3 class="editable" id="service1-title">Organic Produce</h3>
+                <p class="editable" id="service1-desc">Fresh, pesticide-free fruits and vegetables grown naturally.</p>
+            </div>
+            <div class="service">
+                <img id="service2-image" src="https://via.placeholder.com/100x100/388E3C/fff?text=Farm+Tours" alt="Farm Tours">
+                <h3 class="editable" id="service2-title">Farm Tours</h3>
+                <p class="editable" id="service2-desc">Experience farm life with guided tours and educational sessions.</p>
+            </div>
+            <div class="service">
+                <img id="service3-image" src="https://via.placeholder.com/100x100/66BB6A/fff?text=Delivery" alt="Delivery Services">
+                <h3 class="editable" id="service3-title">Delivery Services</h3>
+                <p class="editable" id="service3-desc">Convenient home delivery of our fresh farm products.</p>
+            </div>
+        </div>
+    </section>
 
-    <div class="hero-buttons">
-        <a href="tel:+917798815415" class="call-button">📞 Call Now</a>
-        <a href="https://wa.me/917798815415" class="whatsapp-button">💬 WhatsApp</a>
+    <section id="video" class="video">
+        <h2 class="editable" id="video-title">Our Farm in Action</h2>
+        <p class="editable" id="video-desc">Take a virtual tour of DHANKE'S FARM and see how we grow our produce.</p>
+        <video id="company-video" controls style="max-width: 600px; display: block; margin: 0 auto;">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="editable" id="contact-title">Contact Us</h2>
+        <form action="#" method="post">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" class="editable" id="contact-message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p class="editable" id="footer-text">&copy; 2023 DHANKE'S FARM. All rights reserved.</p>
+        <p class="admin-toggle" onclick="toggleAdmin()">Admin Login</p>
+    </footer>
+
+    <div class="admin-panel" id="admin-panel">
+        <h3>Admin Panel</h3>
+        <input type="password" id="admin-password" placeholder="Enter Password">
+        <button onclick="loginAdmin()">Login</button>
+        <div id="admin-controls" style="display: none;">
+            <p>Edit text by clicking on it. Upload images/videos below:</p>
+            <label>Hero Image: <input type="file" id="hero-upload" accept="image/*"></label>
+            <label>About Image: <input type="file" id="about-upload" accept="image/*"></label>
+            <label>Service 1 Image: <input type="file" id="service1-upload" accept="image/*"></label>
+            <label>Service 2 Image: <input type="file" id="service2-upload" accept="image/*"></label>
+            <label>Service 3 Image: <input type="file" id="service3-upload" accept="image/*"></label>
+            <label>Video File: <input type="file" id="video-upload" accept="video/*"></label>
+            <button onclick="saveChanges()">Save All Changes</button>
+        </div>
     </div>
 
-    <img src="https://via.placeholder.com/400x300?text=Dhanke+Farm"
-         alt="Fresh garlic and wheat farm in Maharashtra - Dhanke Farm">
-</section>
+    <script>
+        let isAdmin = false;
 
-<section id="about">
-    <h2>About Dhanke Farm</h2>
-    <p>
-        Dhanke Farm is a Maharashtra-based agricultural farm producing premium quality garlic and wheat.
-        We focus on natural farming practices and bulk supply for traders and businesses.
-    </p>
-</section>
+        function toggleAdmin() {
+            document.getElementById('admin-panel').style.display = 'block';
+        }
 
-<section id="services">
-    <h2>Our Farm Products</h2>
-    <p style="text-align:center;">
-        🌾 Fresh Garlic &nbsp; | &nbsp; 🌾 Wheat &nbsp; | &nbsp; 🚚 Bulk Supply
-    </p>
-</section>
+        function loginAdmin() {
+            const password = document.getElementById('admin-password').value;
+            if (password === '7798815415') {  // Change this password!
+                isAdmin = true;
+                document.body.classList.add('admin-mode');
+                document.getElementById('admin-controls').style.display = 'block';
+                // Enable editing for all editable elements
+                const editables = document.querySelectorAll('.editable');
+                editables.forEach(el => {
+                    el.contentEditable = 'true';
+                });
+                alert('Admin mode activated. Click text to edit, upload files.');
+            } else {
+                alert('Incorrect password.');
+            }
+        }
 
-<section id="contact">
-    <h2>Contact Dhanke Farm</h2>
-    <p style="text-align:center;">
-        📍 Maharashtra, India <br><br>
-        📞 Phone: <strong>+91 7798815415</strong> <br>
-        💬 WhatsApp available for bulk orders
-    </p>
-</section>
+        // Load saved content from localStorage
+        window.onload = function() {
+            const textElements = ['company-name', 'hero-title', 'hero-text', 'about-title', 'about-text', 'services-title', 'service1-title', 'service1-desc', 'service2-title', 'service2-desc', 'service3-title', 'service3-desc', 'video-title', 'video-desc', 'contact-title', 'contact-message', 'footer-text'];
+            textElements.forEach(id => {
+                const saved = localStorage.getItem(id);
+                if (saved) document.getElementById(id).innerHTML = saved;
+            });
+            // Load images/videos (base64 encoded)
+            const mediaElements = ['hero-image', 'about-image', 'service1-image', 'service2-image', 'service3-image'];
+            mediaElements.forEach(id => {
+                const saved = localStorage.getItem(id);
+                if (saved) document.getElementById(id).src = saved;
+            });
+            const savedVideo = localStorage.getItem('company-video');
+            if (savedVideo) document.getElementById('company-video').src = savedVideo;
+        };
 
-<footer>
-    <p>© 2025 Dhanke Farm. All rights reserved.</p>
-</footer>
+        // Save text edits
+        document.addEventListener('input', function(e) {
+            if (isAdmin && e.target.classList.contains('editable')) {
+                localStorage.setItem(e.target.id, e.target.innerHTML);
+            }
+        });
 
+        // Handle image/video uploads
+        function handleUpload(inputId, targetId, type) {
+            const input = document.getElementById(inputId);
+            input.addEventListener('change', function() {
+                const file = input.files[0];
+                if (file) {
+                    const reader = new FileReader();
+                    reader.onload = function(e) {
+                        document.getElementById(targetId).src = e.target.result;
+                        localStorage.setItem(targetId, e.target.result);
+                    };
+                    reader.readAsDataURL(file);
+                }
+            });
+        }
+        handleUpload('hero-upload', 'hero-image', 'image');
+        handleUpload('about-upload', 'about-image', 'image');
+        handleUpload('service1-upload', 'service1-image', 'image');
+        handleUpload('service2-upload', 'service2-image', 'image');
+        handleUpload('service3-upload', 'service3-image', 'image');
+        handleUpload('video-upload', 'company-video', 'video');
+
+        function saveChanges() {
+            alert('Changes saved to localStorage!');
+        }
+    </script>
 </body>
 </html>
