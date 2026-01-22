@@ -2,17 +2,25 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+
+    <!-- ✅ SEO + MOBILE -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- SEO BASIC -->
+    <!-- ✅ SEO TITLE -->
     <title>Dhanke Farm | Fresh Garlic & Wheat Supplier from Maharashtra</title>
+
+    <!-- ✅ META DESCRIPTION -->
     <meta name="description" content="Dhanke Farm is a trusted farm in Maharashtra supplying fresh garlic, wheat and organic farm products directly from farmers. Call or WhatsApp for bulk orders.">
+
+    <!-- ✅ KEYWORDS -->
     <meta name="keywords" content="Dhanke Farm, garlic supplier Maharashtra, fresh garlic India, wheat supplier, organic farm products">
+
+    <!-- ✅ CANONICAL -->
     <link rel="canonical" href="https://pushpendra54.github.io/dhankefarm/">
 
-    <!-- SOCIAL PREVIEW -->
+    <!-- ✅ SOCIAL PREVIEW -->
     <meta property="og:title" content="Dhanke Farm | Fresh Garlic & Wheat Supplier">
-    <meta property="og:description" content="Fresh garlic and wheat directly from Dhanke Farm, Maharashtra. Farm to market supply.">
+    <meta property="og:description" content="Fresh garlic and wheat directly from Dhanke Farm, Maharashtra.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://pushpendra54.github.io/dhankefarm/">
     <meta property="og:image" content="https://via.placeholder.com/600x400?text=Dhanke+Farm">
@@ -20,65 +28,62 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
 
     <style>
+        /* Reset and Base Styles */
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Roboto', sans-serif; background: #f9f9f9; color: #333; line-height: 1.6; }
-        img { max-width: 100%; border-radius: 8px; }
-        a { text-decoration: none; }
+        body { font-family: 'Roboto', sans-serif; line-height: 1.6; color: #333; background-color: #f9f9f9; }
+        a { text-decoration: none; color: #4CAF50; }
+        img { max-width: 100%; height: auto; border-radius: 8px; }
 
-        header { background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.1); position: sticky; top: 0; }
-        nav { max-width: 1200px; margin: auto; display: flex; justify-content: space-between; padding: 1rem; }
-        nav ul { display: flex; list-style: none; }
-        nav ul li { margin-left: 20px; }
-        nav ul li a { color: #333; font-weight: 500; }
-
-        .logo { font-size: 1.6rem; font-weight: 700; color: #4CAF50; }
+        header { background: #fff; box-shadow: 0 4px 8px rgba(0,0,0,0.1); position: sticky; top: 0; }
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; max-width: 1200px; margin: auto; }
+        .logo { font-size: 1.8rem; font-weight: 700; color: #4CAF50; }
+        nav ul { list-style: none; display: flex; }
+        nav ul li { margin-left: 2rem; }
 
         .hero {
-            background: linear-gradient(135deg, #4CAF50, #2e7d32);
+            background: linear-gradient(135deg, #4CAF50, #388E3C);
             color: white;
             text-align: center;
-            padding: 4rem 1rem;
+            padding: 5rem 2rem;
         }
 
-        .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
-        .hero p { max-width: 600px; margin: auto; font-size: 1.2rem; }
+        .hero h1 { font-size: 2.8rem; margin-bottom: 1rem; }
+        .hero p { font-size: 1.2rem; max-width: 650px; margin: auto; }
 
         .hero-buttons a {
             display: inline-block;
+            padding: 12px 24px;
             margin: 15px;
-            padding: 12px 22px;
             border-radius: 8px;
             color: white;
             font-weight: 500;
         }
 
-        .call { background: #007bff; }
-        .whatsapp { background: #25d366; }
+        .call-button { background: #007bff; }
+        .whatsapp-button { background: #25d366; }
 
-        section { max-width: 1200px; margin: 2rem auto; background: white; padding: 2rem; border-radius: 12px; }
-
-        h2 { text-align: center; color: #4CAF50; margin-bottom: 1.5rem; }
-
-        .about { display: flex; gap: 2rem; flex-wrap: wrap; align-items: center; }
-
-        .services {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
-            gap: 1.5rem;
+        section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: auto;
+            background: white;
+            margin-top: 2rem;
+            border-radius: 12px;
         }
 
-        .service { background: #f1f1f1; padding: 1.5rem; text-align: center; border-radius: 10px; }
+        h2 { text-align: center; color: #4CAF50; margin-bottom: 2rem; }
 
         footer {
             background: #333;
             color: white;
             text-align: center;
             padding: 1.5rem;
+            margin-top: 2rem;
         }
 
-        @media(max-width:768px){
-            .hero h1 { font-size: 2rem; }
+        @media (max-width: 768px) {
             nav ul { flex-direction: column; }
+            .hero h1 { font-size: 2.2rem; }
         }
     </style>
 </head>
@@ -87,7 +92,7 @@
 
 <header>
     <nav>
-        <div class="logo">DHANKE FARM</div>
+        <div class="logo">DHANKE'S FARM</div>
         <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
@@ -98,47 +103,33 @@
 </header>
 
 <section id="home" class="hero">
+    <!-- ✅ SEO H1 (ONLY ONE H1) -->
     <h1>Fresh Garlic & Wheat Supplier from Maharashtra – Dhanke Farm</h1>
-    <p>We supply farm-fresh garlic, wheat and organic produce directly from farmers to wholesalers, traders and businesses.</p>
+
+    <p>We supply farm-fresh garlic, wheat and organic produce directly from farmers to wholesalers and businesses.</p>
 
     <div class="hero-buttons">
-        <a href="tel:+917798815415" class="call">📞 Call Now</a>
-        <a href="https://wa.me/917798815415" class="whatsapp">💬 WhatsApp</a>
+        <a href="tel:+917798815415" class="call-button">📞 Call Now</a>
+        <a href="https://wa.me/917798815415" class="whatsapp-button">💬 WhatsApp</a>
     </div>
+
+    <img src="https://via.placeholder.com/400x300?text=Dhanke+Farm"
+         alt="Fresh garlic and wheat farm in Maharashtra - Dhanke Farm">
 </section>
 
 <section id="about">
     <h2>About Dhanke Farm</h2>
-    <div class="about">
-        <img src="https://via.placeholder.com/350x250?text=Dhanke+Farm" alt="Dhanke Farm organic garlic and wheat cultivation">
-        <p>
-            Dhanke Farm is a Maharashtra-based agricultural farm producing high-quality garlic and wheat.
-            We focus on natural farming practices, quality control and bulk supply for markets and businesses.
-        </p>
-    </div>
+    <p>
+        Dhanke Farm is a Maharashtra-based agricultural farm producing premium quality garlic and wheat.
+        We focus on natural farming practices and bulk supply for traders and businesses.
+    </p>
 </section>
 
 <section id="services">
     <h2>Our Farm Products</h2>
-    <div class="services">
-        <div class="service">
-            <img src="https://via.placeholder.com/150?text=Garlic" alt="Fresh garlic supplier Maharashtra">
-            <h3>Fresh Garlic</h3>
-            <p>Premium quality garlic available for bulk supply.</p>
-        </div>
-
-        <div class="service">
-            <img src="https://via.placeholder.com/150?text=Wheat" alt="Wheat supplier from Maharashtra">
-            <h3>Wheat</h3>
-            <p>High-grade wheat directly from our farm.</p>
-        </div>
-
-        <div class="service">
-            <img src="https://via.placeholder.com/150?text=Delivery" alt="Farm product delivery service">
-            <h3>Bulk Supply</h3>
-            <p>Wholesale and business-to-business delivery.</p>
-        </div>
-    </div>
+    <p style="text-align:center;">
+        🌾 Fresh Garlic &nbsp; | &nbsp; 🌾 Wheat &nbsp; | &nbsp; 🚚 Bulk Supply
+    </p>
 </section>
 
 <section id="contact">
@@ -151,7 +142,7 @@
 </section>
 
 <footer>
-    <p>© 2025 Dhanke Farm. All Rights Reserved.</p>
+    <p>© 2025 Dhanke Farm. All rights reserved.</p>
 </footer>
 
 </body>
